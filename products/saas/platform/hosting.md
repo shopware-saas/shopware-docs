@@ -12,7 +12,7 @@ Shopware SaaS runs on Amazon Web Services in two regions. You choose the region 
 
 Shopware SaaS is available in two regions, **EU** and **US**.
 
-Each region runs in its own isolated environment, so a failure in one region does not affect the other. Within a region, all systems are redundant across several availability zones.
+Each region runs in its own isolated environment, designed so that a failure in one region doesn't affect the other. Within a region, all systems are redundant across several availability zones.
 
 ## Where your data is stored
 

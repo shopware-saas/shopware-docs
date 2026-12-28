@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 340" width="1040" height="340" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 340" width="1040" height="340" role="img" aria-labelledby="t d">
   <title id="t">How apps and other systems connect to a Shopware SaaS shop</title>
   <desc id="d">Shopware SaaS runs your shop, including the Storefront and Administration, and handles updates, scaling and security. App scripts and themes run inside SaaS. Systems hosted by you or the app developer connect through the shop's interfaces: the shop sends webhooks to app backends, and app backends call the Admin API. Headless frontends use the Store API for catalog, cart and checkout. ERP, PIM and other systems use the Admin API, for example to sync products and orders.</desc>
   <defs>

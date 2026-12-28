@@ -6,12 +6,12 @@ nav:
 
 # Availability, backups and recovery
 
-The Shopware SaaS infrastructure is designed for 99% annual availability, runs redundantly across availability zones, and is watched by a 24/7 on-call team. Your shop's data is backed up daily, before every update, and off-site.
+Shopware runs and monitors the platform around the clock, so you don't need your own on-call or backup setup. The infrastructure is designed for 99% annual availability and runs redundantly across availability zones, and your shop's data is backed up at least daily, before every update, and off-site.
 
 ## Availability
 
-- The infrastructure is designed for 99% annual availability, the same for all plans. Planned maintenance of up to 8 hours a month is excluded ([GTC](https://www.shopware.com/en/gtc/), clause 34.3).
-- All systems run redundantly across several availability zones; one zone can fail without impact on your shop.
+- The infrastructure is designed for 99% annual availability, the same for all plans. Planned maintenance is excluded, as set out in the [GTC](https://www.shopware.com/en/gtc/).
+- All systems run redundantly across several availability zones and are designed to tolerate the failure of a zone.
 - A 24/7 on-call team responds to platform incidents.
 
 ## Status page and incidents
@@ -24,28 +24,19 @@ Most updates switch your shop to the new version without downtime. Updates that 
 
 ## Backups
 
-- Every shop database is backed up daily and before every update or database migration.
+- Every shop database is backed up at least daily and before every update or database migration.
 - Off-site backups are stored with a second provider.
-- File storage is versioned, keeping changes for 30 days.
-- Backups are encrypted and kept for the contract term and up to 60 days after it ends.
+- Backups are encrypted and kept for a limited period after the contract ends.
 - Search indexes and caches are not backed up; they are rebuilt from the database.
-
-## Recovery objectives
-
-| Objective                                             | Target         |
-| ----------------------------------------------------- | -------------- |
-| Recovery point objective (RPO)                        | Up to 6 hours  |
-| Recovery time objective (RTO), single shop            | Up to 24 hours |
-| Recovery time objective (RTO), platform-wide incident | Up to 6 hours  |
 
 ## Restoring your shop
 
-If you lose data, for example after an accidental bulk delete, Shopware can restore your shop from a backup. Restores are free and requested through support; there is no self-service restore.
+Backups exist to recover your shop from severe failures, such as data corruption or a platform incident. They are not an undo feature, so there is no self-service restore.
 
 ::: warning
-Restores replace the whole database. Single products or orders can't be restored on their own, and anything that changed between the backup and the restore is lost. Treat a restore as a last resort.
+A restore replaces the whole database. Single products or orders can't be restored on their own, and anything that changed between the backup and the restore is lost. If a restore is needed, Shopware support handles it at no extra cost.
 :::
 
 ## Disaster recovery
 
-Database snapshots, files, secrets and container images are replicated to a standby in another region. Shopware maintains a documented disaster recovery plan and runs recovery drills regularly.
+Critical data is replicated to another region. Shopware maintains a disaster recovery plan with defined recovery objectives and tests it regularly.

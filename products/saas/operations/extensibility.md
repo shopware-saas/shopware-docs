@@ -1,12 +1,20 @@
 ---
 nav:
   title: 'Extensibility and APIs'
-  position: 30
+  position: 10
 ---
 
 # Extensibility and APIs
 
-You extend Shopware SaaS through the [app system](../../../concepts/extensions/apps-concept.md): apps from the Shopware Store, your own private apps, app scripts running inside SaaS, themes, webhooks and the APIs. Because Shopware runs the platform for you, extensions are built as apps rather than plugins.
+You extend Shopware SaaS through the [app system](../../../concepts/extensions/apps-concept.md): themes, app scripts that run inside SaaS, apps from the Shopware Store, your own private apps, webhooks and the APIs. Many customizations need no server of your own. Because Shopware runs the platform for you, extensions are built as apps rather than plugins.
+
+## Start without a backend
+
+Many customizations run entirely inside SaaS, with nothing for you to host or operate:
+
+- **Themes** change the look and templates of your storefront.
+- **App scripts** run your logic inside SaaS, for example to [adjust the cart](../../../guides/plugins/apps/app-scripts/cart-manipulation.md), [load additional data for the storefront](../../../guides/plugins/apps/app-scripts/data-loading.md) or [add custom API endpoints](../../../guides/plugins/apps/app-scripts/custom-endpoints.md).
+- **Apps from the Shopware Store** marked **Cloud** are ready to install.
 
 ## How apps connect
 
@@ -29,15 +37,16 @@ App scripts and themes run inside SaaS. App backends, headless frontends and you
 
 Extensions that work on Shopware SaaS are marked **Cloud** in the [Shopware Store](https://store.shopware.com). You may also see Shopware SaaS called "Shopware Cloud"; both names refer to the same product.
 
-## When an app needs a backend
+## Add a backend when you need one
 
-Not every app needs its own server. Themes and [app scripts](../../../guides/plugins/apps/app-scripts/index.md) are part of the app itself and run inside SaaS.
+When your app reacts to events, syncs data with other systems, or provides payment methods or tax providers, it gets a small backend of its own. You can run it wherever suits you, for example as a serverless function. The [App SDKs](../../../guides/plugins/apps/app-sdks/index.md) take care of registration, request signing and authenticated API calls, so you can focus on your app's logic.
 
-An app needs a backend when it receives webhooks, calls the Admin API with its own credentials, or provides payment methods, tax providers or other backend-driven features. See the [app base guide](../../../guides/plugins/apps/app-base-guide.md) for the full list. The app developer hosts that backend; it doesn't run on the SaaS infrastructure.
+The [app base guide](../../../guides/plugins/apps/app-base-guide.md) lists which features need a backend. You or the app developer host it, outside the SaaS infrastructure.
 
 ## APIs
 
-- The Admin API and Store API are available. Connect external systems through API integrations.
+- The full Admin API and Store API are available, so you connect ERP, PIM and other systems the same way as with any Shopware shop. Use API integrations for access.
+- Direct database access and SSH access are not available. Use the APIs and the import/export feature to read and change data.
 - Rate limiting is in place to protect the platform.
 - Split large payloads into several requests, for example with pagination.
 

@@ -6,29 +6,20 @@ nav:
 
 # Limits and scaling
 
-Shopware SaaS sets no limits on your catalog or traffic. The infrastructure scales automatically, and only a few technical limits apply.
+Shopware SaaS scales with your shop: traffic peaks such as campaigns are handled automatically, without booking capacity in advance. There are no fixed limits on your catalog or traffic. The technical values below help you plan uploads, imports and integrations.
 
-## Automatic scaling
+## Technical values
 
-Shopware SaaS scales automatically with demand. You don't need to announce campaigns such as Black Friday or TV advertising in advance.
+| Limit                                                 | Value                                                 |
+| ----------------------------------------------------- | ----------------------------------------------------- |
+| Products, variants, orders, customers, sales channels | No fixed limit                                        |
+| Bandwidth and traffic                                 | No fixed cap                                          |
+| Maximum file size                                     | 30 MB                                                 |
+| Memory and execution time per request                 | Limited; split large operations into smaller requests |
+| API requests                                          | Rate limiting is in place to protect the platform     |
 
-## Technical limits
-
-| Limit                                                 | Value                                             |
-| ----------------------------------------------------- | ------------------------------------------------- |
-| Products, variants, orders, customers, sales channels | No limit                                          |
-| Bandwidth and traffic                                 | No cap                                            |
-| Maximum file size                                     | 30 MB                                             |
-| PHP memory limit                                      | 512 MB                                            |
-| Maximum request execution time                        | 30 seconds                                        |
-| API requests                                          | Rate limiting is in place to protect the platform |
-
-For large API requests, split the data into several requests, for example with pagination.
+All usage is subject to fair use. For large data volumes, use pagination or the import/export feature.
 
 ## Background jobs
 
 Shopware runs background jobs such as imports, exports, indexing and scheduled tasks for you. There are no hard limits, but throughput is capped to protect the platform, so very large datasets may take longer to process.
-
-## Fair use
-
-Shopware monitors usage for fair use. No restrictions are enforced today.

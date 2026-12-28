@@ -6,7 +6,7 @@ nav:
 
 # Delivery, CDN and performance
 
-Every Shopware SaaS shop is delivered through Fastly's global CDN, with full page caching, HTTP/2 and HTTP/3, and image optimization included at no extra cost.
+Your storefront is served close to your shoppers worldwide, without you setting up or tuning a CDN. Every Shopware SaaS shop is delivered through Fastly's global CDN: cached pages and images are served from locations near your shoppers, images are optimized automatically, and the cache is cleared for you when content changes. All of this is included at no extra cost.
 
 ## How a request is served
 
@@ -18,12 +18,11 @@ Cached pages are answered directly at the Fastly edge, close to the shopper. Eve
 
 - Fastly's full global network serves your storefront, with no regional restriction on delivery.
 - Static assets, media and full storefront pages are cached at the edge.
-- HTTP/2 and HTTP/3 are enabled.
-- TLS 1.2 or newer is enforced on all connections.
+- All traffic is served over HTTPS.
 
 ## Image optimization
 
-Images are optimized at the CDN edge. This is included in every SaaS plan at no extra cost.
+Images are optimized at the CDN edge, in every SaaS plan.
 
 ## Cache invalidation
 
@@ -31,4 +30,4 @@ When products, prices or stock change, the affected cache entries are queued and
 
 ## Using your own CDN
 
-Placing your own CDN, for example Cloudflare, in front of a SaaS shop is not supported and may break the shop. Fastly is the only CDN in front of Shopware SaaS.
+Fastly is built into every SaaS shop, so you don't need a CDN of your own. Placing another CDN, for example Cloudflare, in front of a SaaS shop is not supported and may break the shop.

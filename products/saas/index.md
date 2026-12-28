@@ -6,7 +6,18 @@ nav:
 
 # Shopware SaaS
 
-Shopware SaaS is Shopware run as a fully managed cloud service. Shopware hosts, secures, scales and updates your shop, and you customize it through the [app system](../../concepts/extensions/apps-concept.md) and themes.
+Shopware SaaS is Shopware run as a fully managed cloud service. Shopware hosts, secures, scales and updates your shop and continuously improves the software and infrastructure underneath it. You customize your shop through the [app system](../../concepts/extensions/apps-concept.md) and themes.
+
+## What Shopware runs for you
+
+- Servers, databases, search and scaling
+- A global CDN with full page cache and image optimization
+- TLS certificates for all your domains
+- A mail service for transactional emails
+- Updates and security patches
+- Backups, monitoring and a 24/7 on-call team
+
+You focus on your shop and your customizations.
 
 ## Who Shopware SaaS is for
 
@@ -19,14 +30,18 @@ Need to change Shopware's core? Then [Shopware PaaS Native](../paas/shopware/ind
 | Topic         | Shopware SaaS                                                                                          |
 | ------------- | ------------------------------------------------------------------------------------------------------ |
 | Hosting       | AWS, with regions in the EU and the US, chosen when the shop is created                                |
-| CDN           | Fastly global network, full page cache, HTTP/2 and HTTP/3, image optimization included                 |
+| CDN           | Fastly global network, full page cache, image optimization included                                    |
 | Availability  | Infrastructure designed for 99% annual availability, redundant across availability zones, 24/7 on-call |
-| Backups       | Daily and before every update, plus off-site copies; RPO up to 6 hours                                 |
+| Backups       | At least daily and before every update, plus off-site copies                                           |
 | Security      | ISO 27001 certified, DDoS protection, encryption at rest and in transit, SSO with 2FA                  |
-| Limits        | No limits on products, orders or customers; no traffic cap; maximum file size 30 MB                    |
+| Limits        | No fixed limits on products, orders, customers or traffic; fair use applies; maximum file size 30 MB   |
 | Customization | Apps, app scripts, private apps, themes, Store extensions marked **Cloud**                             |
-| Updates       | Automatic; new versions and security patches reach SaaS before the self-hosted release                 |
-| Pricing       | All technical services included in the plan fee; nothing billed by usage                               |
+| APIs          | Full Admin API and Store API                                                                           |
+| Access        | Administration and APIs; no database or SSH access                                                     |
+| Updates       | Automatic; new versions and security patches typically reach SaaS before the self-hosted release       |
+| Pricing       | Technical services included in the plan fee                                                            |
+
+Contractual commitments are defined in the [GTC](https://www.shopware.com/en/gtc/). This documentation describes the service and may change.
 
 ## In this section
 
@@ -37,16 +52,15 @@ Need to change Shopware's core? Then [Shopware PaaS Native](../paas/shopware/ind
 - [Limits and scaling](platform/limits.md)
 - [Availability, backups and recovery](platform/availability.md)
 
-### [Security](security/index.md)
+### [Security and compliance](security.md)
 
-- [Security and compliance](security/security-and-compliance.md)
-- [Shared responsibility](security/shared-responsibility.md)
+Certifications, encryption, network protection, admin login and shared responsibility.
 
 ### [Running your shop](operations/index.md)
 
+- [Extensibility and APIs](operations/extensibility.md)
 - [Domains, TLS and environments](operations/domains-and-environments.md)
 - [Email delivery](operations/email.md)
-- [Extensibility and APIs](operations/extensibility.md)
 - [Updates and releases](operations/updates.md)
 - [Logs, monitoring and support](operations/support.md)
 
