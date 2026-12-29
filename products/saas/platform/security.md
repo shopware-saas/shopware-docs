@@ -1,7 +1,7 @@
 ---
 nav:
-  title: 'Security and compliance'
-  position: 30
+  title: 'Security'
+  position: 50
 ---
 
 # Security and compliance
@@ -32,7 +32,6 @@ By default, a shop can only be reached by visitors from Europe (the whole contin
 - Admins sign in to the Administration with their Shopware Account (single sign-on); there is no separate shop password.
 - Two-factor authentication is available through the Shopware Account.
 - External systems such as ERPs connect through API integrations; password login over the API is disabled.
-- An IP allowlist is available only for Shopware's maintenance mode, not for the Administration in general.
 
 ## Payment card data
 
@@ -40,11 +39,11 @@ Card data never passes through Shopware SaaS. Payments are handled by payment pr
 
 ## Security patches
 
-Security patches are applied automatically and usually reach SaaS before they are released publicly for self-hosted Shopware.
+Security patches are applied automatically and reach SaaS before they are released publicly for self-hosted Shopware.
 
 ## Access by Shopware staff
 
-Only authorized Shopware engineers have system-level access, used to fix errors, on a least-privilege basis and over encrypted connections. All infrastructure activity is logged. Support can access your Administration only through a support link you create.
+Only authorized Shopware engineers have system-level access to operate the platform and resolve issues, on a least-privilege basis and over encrypted connections. All infrastructure activity is logged. Support can access your Administration only through a support link you create.
 
 ## Shared responsibility
 

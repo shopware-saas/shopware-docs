@@ -1,6 +1,6 @@
 ---
 nav:
-  title: 'Hosting and data residency'
+  title: 'Hosting and regions'
   position: 10
 ---
 
@@ -12,13 +12,12 @@ Shopware SaaS runs on Amazon Web Services in two regions. You choose the region 
 
 Shopware SaaS is available in two regions, **EU** and **US**.
 
-Each region runs in its own isolated environment, designed so that a failure in one region doesn't affect the other. Within a region, all systems are redundant across several availability zones.
+Each region runs in its own isolated environment, designed so that a failure in one region doesn't affect the other. Within a region, all systems are redundant across several data centers.
 
 ## Where your data is stored
 
 - Your shop's database, files, cache and search index are stored in your shop's region.
 - Public media such as images and videos is delivered worldwide through the Fastly CDN.
-- Backups are also stored off-site with a second provider, so they survive an outage of the primary infrastructure.
 
 ## Data processing agreement
 

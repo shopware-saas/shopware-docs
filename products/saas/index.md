@@ -25,46 +25,45 @@ Shopware SaaS is for merchants who want to sell without running infrastructure. 
 
 Need to change Shopware's core? Then [Shopware PaaS Native](../paas/shopware/index.md) or self-hosting is the better fit.
 
-## At a glance
+## Key facts
 
-| Topic         | Shopware SaaS                                                                                          |
-| ------------- | ------------------------------------------------------------------------------------------------------ |
-| Hosting       | AWS, with regions in the EU and the US, chosen when the shop is created                                |
-| CDN           | Fastly global network, full page cache, image optimization included                                    |
-| Availability  | Infrastructure designed for 99% annual availability, redundant across availability zones, 24/7 on-call |
-| Backups       | At least daily and before every update, plus off-site copies                                           |
-| Security      | ISO 27001 certified, DDoS protection, encryption at rest and in transit, SSO with 2FA                  |
-| Limits        | No fixed limits on products, orders, customers or traffic; fair use applies; maximum file size 30 MB   |
-| Customization | Apps, app scripts, private apps, themes, Store extensions marked **Cloud**                             |
-| APIs          | Full Admin API and Store API                                                                           |
-| Access        | Administration and APIs; no database or SSH access                                                     |
-| Updates       | Automatic; new versions and security patches typically reach SaaS before the self-hosted release       |
-| Pricing       | Technical services included in the plan fee                                                            |
+| Topic         | Shopware SaaS                                                                                              |
+| ------------- | ---------------------------------------------------------------------------------------------------------- |
+| Hosting       | AWS, with regions in the EU and the US, chosen when the shop is created                                    |
+| CDN           | Fastly global network, full page cache, image optimization included                                        |
+| Availability  | Infrastructure designed for 99% annual availability, redundant across several data centers, 24/7 on-call   |
+| Backups       | At least daily and before every update                                                                     |
+| Security      | ISO 27001 certified, DDoS protection, encryption at rest and in transit, SSO with 2FA                      |
+| Limits        | No fixed limits on products, orders, customers or traffic; fair use applies                                |
+| Customization | Apps, app scripts, private apps, themes, Store extensions marked **Cloud**                                 |
+| APIs          | Full Admin API and Store API                                                                               |
+| Access        | Administration and APIs; no database or SSH access                                                         |
+| Updates       | Automatic; new versions and security patches reach SaaS before the self-hosted release                     |
+| Pricing       | Technical services included in the plan fee; see [Pricing](https://www.shopware.com/en/pricing/) for plans |
 
 Contractual commitments are defined in the [GTC](https://www.shopware.com/en/gtc/). This documentation describes the service and may change.
 
 ## In this section
 
+### [Apps and APIs](apps-and-apis.md)
+
+What you can build on Shopware SaaS: themes, app scripts, Store apps, private apps, webhooks and the full Admin and Store API.
+
 ### [Platform](platform/index.md)
 
-- [Hosting and data residency](platform/hosting.md)
-- [Delivery, CDN and performance](platform/delivery.md)
-- [Limits and scaling](platform/limits.md)
-- [Availability, backups and recovery](platform/availability.md)
-
-### [Security and compliance](security.md)
-
-Certifications, encryption, network protection, admin login and shared responsibility.
+- [Hosting and regions](platform/hosting.md)
+- [Performance and CDN](platform/delivery.md)
+- [Scaling and limits](platform/limits.md)
+- [Availability and backups](platform/availability.md)
+- [Security](platform/security.md)
 
 ### [Running your shop](operations/index.md)
 
-- [Extensibility and APIs](operations/extensibility.md)
-- [Domains, TLS and environments](operations/domains-and-environments.md)
-- [Email delivery](operations/email.md)
-- [Updates and releases](operations/updates.md)
-- [Logs, monitoring and support](operations/support.md)
+- [Domains and staging](operations/domains-and-environments.md)
+- [Email](operations/email.md)
+- [Updates](operations/updates.md)
+- [Support](operations/support.md)
 
-### [Data and pricing](commercial/index.md)
+### [Migration](migration.md)
 
-- [Data ownership, export and exit](commercial/data-and-exit.md)
-- [What's included](commercial/whats-included.md)
+Moving to Shopware SaaS, and taking your data with you if your needs change.

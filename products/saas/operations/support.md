@@ -1,15 +1,13 @@
 ---
 nav:
-  title: 'Logs, monitoring and support'
-  position: 50
+  title: 'Support'
+  position: 40
 ---
 
-# Logs, monitoring and support
+# Monitoring and support
 
-Shopware monitors the platform around the clock and handles infrastructure issues for you. Application and infrastructure logs stay with Shopware; support uses them when you need help.
+Shopware monitors your shop and the platform around the clock and acts proactively on issues it detects. When you contact support, Shopware's team uses the application and infrastructure logs to help you.
 
-- **Logs:** not accessible to merchants and can't be forwarded to your own tools.
-- **Audit log:** what Shopware offers out of the box; there is no additional SaaS audit log.
+- **Support:** if you run into an error you can't explain, reach out to support by opening a ticket through your Shopware Account. The support scope depends on your plan; see the [plan feature descriptions](https://docs.shopware.com/en/shopware-6-en/features).
+- **Agencies:** invite your agency to your shop as users with the roles they need.
 - **Analytics and tracking:** add your own scripts, for example through your theme.
-- **Support:** open a ticket through your Shopware Account. Support can, for example, clear caches, reindex your shop and restore your shop after a severe failure. The support scope depends on your plan; see the [plan feature descriptions](https://docs.shopware.com/en/shopware-6-en/features).
-- **Agencies:** work in your shop as admin users you invite.

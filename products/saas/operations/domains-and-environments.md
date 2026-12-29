@@ -1,10 +1,10 @@
 ---
 nav:
-  title: 'Domains, TLS and environments'
-  position: 20
+  title: 'Domains and staging'
+  position: 10
 ---
 
-# Domains, TLS and environments
+# Domains, certificates and staging shops
 
 You connect your own domains yourself in the Administration. Shopware issues and renews all TLS certificates automatically, so you don't have to track certificate expiry.
 
@@ -17,8 +17,8 @@ You connect your own domains yourself in the Administration. Shopware issues and
 
 ## TLS certificates
 
-Shopware issues and renews TLS certificates automatically for all domains, including your custom domains. Uploading your own certificates is not supported.
+Shopware issues and renews TLS certificates automatically for all domains, including your custom domains.
 
 ## Staging shops
 
-A staging shop is a separate SaaS shop, booked like any other, with no connection to your production shop. Configuration isn't synced between them automatically. To keep a staging shop private, use Shopware's maintenance mode, which supports IP filters and password protection.
+A staging shop is booked as a separate SaaS shop and has no connection to your production shop. Contact your account manager or [Shopware sales](https://www.shopware.com/en/contact/) for details. To keep a staging shop private, use Shopware's maintenance mode, which supports IP filters and password protection.

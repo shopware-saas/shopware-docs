@@ -1,7 +1,7 @@
 ---
 nav:
-  title: 'Email delivery'
-  position: 30
+  title: 'Email'
+  position: 20
 ---
 
 # Email delivery
@@ -16,7 +16,6 @@ By default, emails are sent from a Shopware address on `mail.shopware.store`. To
 
 Add your sending domain in the Administration under **Domains** and add the DNS records shown there. Shopware then signs all emails from your domain with DKIM. Adding SPF and DMARC records is recommended for better deliverability.
 
-## Own SMTP server and delivery logs
+## Own SMTP server
 
-- All transactional email goes through Shopware's mail service; using your own SMTP server or email provider is not supported.
-- Delivery logs, bounces and complaints aren't shown in the Administration.
+All transactional email goes through Shopware's mail service; using your own SMTP server or email provider is not supported.
