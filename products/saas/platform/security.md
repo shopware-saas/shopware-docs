@@ -1,6 +1,6 @@
 ---
 nav:
-  title: 'Security'
+  title: 'Security and compliance'
   position: 50
 ---
 

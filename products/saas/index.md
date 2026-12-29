@@ -51,18 +51,18 @@ What you can build on Shopware SaaS: themes, app scripts, Store apps, private ap
 
 ### [Platform](platform/index.md)
 
-- [Hosting and regions](platform/hosting.md)
+- [Hosting and data residency](platform/hosting.md)
 - [Performance and CDN](platform/delivery.md)
 - [Scaling and limits](platform/limits.md)
 - [Availability and backups](platform/availability.md)
-- [Security](platform/security.md)
+- [Security and compliance](platform/security.md)
 
 ### [Running your shop](operations/index.md)
 
 - [Domains and staging](operations/domains-and-environments.md)
 - [Email](operations/email.md)
 - [Updates](operations/updates.md)
-- [Support](operations/support.md)
+- [Monitoring and support](operations/support.md)
 
 ### [Migration](migration.md)
 

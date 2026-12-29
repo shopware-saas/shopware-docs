@@ -4,7 +4,7 @@ nav:
   position: 30
 ---
 
-# Updates and releases
+# Updates
 
 Shopware keeps your shop up to date for you. Every SaaS shop is updated automatically and benefits from continuous improvements to the software and infrastructure underneath it. SaaS always runs ahead of the self-hosted release.
 

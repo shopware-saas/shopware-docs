@@ -1,6 +1,6 @@
 ---
 nav:
-  title: 'Hosting and regions'
+  title: 'Hosting and data residency'
   position: 10
 ---
 

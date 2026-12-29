@@ -4,7 +4,7 @@ nav:
   position: 50
 ---
 
-# Moving to and from Shopware SaaS
+# Migration
 
 Move your shop to Shopware SaaS with guided tools, and take your data with you if your needs change.
 

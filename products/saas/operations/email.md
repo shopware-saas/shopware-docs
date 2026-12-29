@@ -4,7 +4,7 @@ nav:
   position: 20
 ---
 
-# Email delivery
+# Email
 
 Shopware SaaS includes a mail service for transactional emails such as order confirmations and password resets. Shopware operates it on infrastructure with an established sending reputation, so you don't run, secure or tune your own mail server.
 

@@ -1,6 +1,6 @@
 ---
 nav:
-  title: 'Support'
+  title: 'Monitoring and support'
   position: 40
 ---
 

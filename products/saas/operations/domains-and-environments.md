@@ -4,7 +4,7 @@ nav:
   position: 10
 ---
 
-# Domains, certificates and staging shops
+# Domains and staging
 
 You connect your own domains yourself in the Administration. Shopware issues and renews all TLS certificates automatically, so you don't have to track certificate expiry.
 
